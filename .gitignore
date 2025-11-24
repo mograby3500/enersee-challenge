@@ -1,0 +1,3 @@
+.vscode
+*.env
+backend/__pycache__/
