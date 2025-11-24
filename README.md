@@ -12,7 +12,7 @@ This repository contains the code for the ENERSEE Challenge, which includes a ba
    git clone https://github.com/your-username/enersee-challenge.git
     cd enerseee-challenge
     ```
-2. Create a `.env` file in the `backend/` directory with the necessary environment variables.
+2. Create a `.env` file in the root directory with the necessary environment variables.
 3. Build and run the Docker containers:
 4. ```bash
    docker-compose up --build
